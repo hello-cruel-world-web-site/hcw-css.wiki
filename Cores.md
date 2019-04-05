@@ -1,29 +1,31 @@
  # Cores
   Essas são as cores presentes no framework:
-- `amber`:
-- `aqua`:
-- `blue`:
-- `light-blue`:
-- `brown`:
-- `cyan`:
-- `blue-gray`:
-- `green`:
-- `light-green`:
-- `indigo`:
-- `khaki`:
-- `lime`:
-- `orange`:
-- `amber`:
-- `amber`:
-- `amber`:
-- `amber`:
-- `amber`:
-- `amber`:
-- `amber`:
-- `amber`:
-- `amber`:
-- `amber`:
-
+- `amber`: cor de fundo <span style="background-color: #ffc107; padding:5px; "></span>
+- `aqua`: cor de fundo <span style="background-color: #00ffff; padding:5px; "></span>
+- `blue`: cor de fundo <span style="background-color: #2196F3; padding:5px; "></span>
+- `light-blue`: cor de fundo <span style="background-color: #87CEEB; padding:5px; "></span>
+- `brown`: cor de fundo <span style="background-color: #795548; padding:5px; "></span>
+- `cyan`: cor de fundo <span style="background-color: #00bcd4 padding:5px; "></span>
+- `blue-gray`: cor de fundo <span style="background-color: #607d8b; padding:5px; "></span>
+- `green`: cor de fundo <span style="background-color: #4CAF50; padding:5px; "></span>
+- `light-green`: cor de fundo <span style="background-color: #8bc34a; padding:5px; "></span>
+- `indigo`: cor de fundo <span style="background-color: #3f51b5; padding:5px; "></span>
+- `khaki`: cor de fundo <span style="background-color: #f0e68c; padding:5px; "></span>
+- `lime`: cor de fundo <span style="background-color: #cddc39; padding:5px; "></span>
+- `orange`: cor de fundo <span style="background-color: #ff9800; padding:5px; "></span>
+- `deep-orange`: cor de fundo <span style="background-color: #ff5722; padding:5px; "></span>
+- `pink`: cor de fundo <span style="background-color: #e91e63; padding:5px; "></span>
+- `purple`: cor de fundo <span style="background-color: #9c27b0; padding:5px; "></span>
+- `deep-purple`: cor de fundo <span style="background-color:#673ab7; padding:5px; "></span>
+- `red`: cor de fundo <span style="background-color: #f44336; padding:5px; "></span>
+- `sand`: cor de fundo <span style="background-color: #fdf5e6; padding:5px; "></span>
+- `teal`: cor de fundo <span style="background-color: #009688; padding:5px; "></span>
+- `yellow`: cor de fundo <span style="background-color: #ffeb3b; padding:5px; "></span>
+- `white`: cor de fundo <span style="background-color: #fff; padding:5px; "></span>
+- `black`: cor de fundo <span style="background-color: #000; padding:5px; "></span>
+- `gray`: cor de fundo <span style="background-color: #9e9e9e; padding:5px; "></span>
+- `light-gray`: cor de fundo <span style="background-color: #f1f1f1; padding:5px; "></span>
+- `dark-gray`: cor de fundo <span style="background-color: #616161; padding:5px; "></span>
 - `pale-red`: cor de fundo <span style="background-color: #ffdddd; padding:5px; "></span>
 - `pale-yellow`: cor de fundo <span style="background-color: #ffffcc; padding:5px; "></span>
 - `pale-blue`: cor de fundo <span style="background-color: #ddffff; padding:5px; "></span>
